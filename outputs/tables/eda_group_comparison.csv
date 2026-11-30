@@ -1,0 +1,17 @@
+Feature,Suitable_Mean,Not_Suitable_Mean,Mean_Diff_(S-NS),Suitable_Median,Not_Suitable_Median,Target_Corr
+Organic_Carbon_pct,0.918,0.583,0.335,0.848,0.556,0.477
+pH,7.153,6.742,0.412,7.19,6.72,0.27
+Available_N_kg_ha,284.274,240.5,43.774,284.4,237.7,0.237
+Available_P_kg_ha,33.49,26.661,6.829,34.2,26.3,0.2
+Available_K_kg_ha,276.168,238.186,37.982,259.9,232.3,0.148
+Available_S_mg_kg,16.947,14.962,1.985,17.04,14.57,0.148
+Years_Chemical_Input,4.709,5.619,-0.909,4.0,5.0,-0.111
+Available_Zn_mg_kg,0.76,0.804,-0.044,0.68,0.74,-0.059
+Soil_Moisture_pct,28.93,28.028,0.902,28.7,28.1,0.05
+Available_Cu_mg_kg,0.761,0.784,-0.023,0.68,0.71,-0.029
+Annual_Rainfall_mm,947.489,966.779,-19.29,907.0,955.7,-0.022
+Available_Mn_mg_kg,9.068,9.281,-0.213,7.77,7.76,-0.02
+Available_Fe_mg_kg,20.674,20.339,0.335,17.42,16.91,0.013
+Available_B_mg_kg,0.659,0.669,-0.01,0.57,0.58,-0.013
+EC_dS_m,0.42,0.414,0.006,0.363,0.356,0.012
+Mean_Temperature_C,26.94,27.026,-0.087,26.9,26.9,-0.012

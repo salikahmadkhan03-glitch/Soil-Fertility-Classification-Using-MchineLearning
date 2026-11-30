@@ -1,0 +1,5 @@
+Model,Train_Accuracy,CV_ROC_AUC_Mean,CV_ROC_AUC_Std,Test_Accuracy,Precision,Recall,F1_Score,ROC_AUC,Best_Params
+Logistic Regression,0.865,0.9236,0.0044,0.79,0.7722,0.7176,0.7439,0.8882,"{""C"": 0.1}"
+Random Forest,0.9988,0.9182,0.0106,0.765,0.7436,0.6824,0.7117,0.8764,"{""max_depth"": null, ""min_samples_leaf"": 3, ""n_estimators"": 100}"
+K-Nearest Neighbors,1.0,0.8697,0.0166,0.74,0.7538,0.5765,0.6533,0.854,"{""n_neighbors"": 21, ""weights"": ""distance""}"
+Decision Tree,0.8725,0.8192,0.0161,0.75,0.7059,0.7059,0.7059,0.7984,"{""max_depth"": 5, ""min_samples_leaf"": 10}"

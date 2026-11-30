@@ -1,0 +1,167 @@
+{
+  "dataset_rows": 1000,
+  "dataset_cols": 24,
+  "class_balance": {
+    "Not Suitable": 577,
+    "Suitable": 423
+  },
+  "leakage_proof": {
+    "dropped_columns": [
+      "Sample_ID",
+      "Suitability_Score"
+    ],
+    "suitable_min_score": 55.0,
+    "not_suitable_max_score": 55.0
+  },
+  "split": {
+    "train_rows": 800,
+    "test_rows": 200,
+    "train_positive_rate": 0.4225,
+    "test_positive_rate": 0.425
+  },
+  "naive_baseline_accuracy": 0.575,
+  "model_results": [
+    {
+      "Model": "Logistic Regression",
+      "Train_Accuracy": 0.865,
+      "CV_ROC_AUC_Mean": 0.9236,
+      "CV_ROC_AUC_Std": 0.0044,
+      "Test_Accuracy": 0.79,
+      "Precision": 0.7722,
+      "Recall": 0.7176,
+      "F1_Score": 0.7439,
+      "ROC_AUC": 0.8882,
+      "Best_Params": "{\"C\": 0.1}"
+    },
+    {
+      "Model": "Random Forest",
+      "Train_Accuracy": 0.9988,
+      "CV_ROC_AUC_Mean": 0.9182,
+      "CV_ROC_AUC_Std": 0.0106,
+      "Test_Accuracy": 0.765,
+      "Precision": 0.7436,
+      "Recall": 0.6824,
+      "F1_Score": 0.7117,
+      "ROC_AUC": 0.8764,
+      "Best_Params": "{\"max_depth\": null, \"min_samples_leaf\": 3, \"n_estimators\": 100}"
+    },
+    {
+      "Model": "K-Nearest Neighbors",
+      "Train_Accuracy": 1.0,
+      "CV_ROC_AUC_Mean": 0.8697,
+      "CV_ROC_AUC_Std": 0.0166,
+      "Test_Accuracy": 0.74,
+      "Precision": 0.7538,
+      "Recall": 0.5765,
+      "F1_Score": 0.6533,
+      "ROC_AUC": 0.854,
+      "Best_Params": "{\"n_neighbors\": 21, \"weights\": \"distance\"}"
+    },
+    {
+      "Model": "Decision Tree",
+      "Train_Accuracy": 0.8725,
+      "CV_ROC_AUC_Mean": 0.8192,
+      "CV_ROC_AUC_Std": 0.0161,
+      "Test_Accuracy": 0.75,
+      "Precision": 0.7059,
+      "Recall": 0.7059,
+      "F1_Score": 0.7059,
+      "ROC_AUC": 0.7984,
+      "Best_Params": "{\"max_depth\": 5, \"min_samples_leaf\": 10}"
+    }
+  ],
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        97,
+        18
+      ],
+      [
+        24,
+        61
+      ]
+    ],
+    "K-Nearest Neighbors": [
+      [
+        99,
+        16
+      ],
+      [
+        36,
+        49
+      ]
+    ],
+    "Decision Tree": [
+      [
+        90,
+        25
+      ],
+      [
+        25,
+        60
+      ]
+    ],
+    "Random Forest": [
+      [
+        95,
+        20
+      ],
+      [
+        27,
+        58
+      ]
+    ]
+  },
+  "top_10_rf_features": [
+    {
+      "Feature": "Organic_Carbon_pct",
+      "RF_Importance": 0.25240299682430156,
+      "LR_Coefficient": 1.7985248008713317
+    },
+    {
+      "Feature": "pH",
+      "RF_Importance": 0.105119453451396,
+      "LR_Coefficient": 0.8371428487545417
+    },
+    {
+      "Feature": "Available_N_kg_ha",
+      "RF_Importance": 0.07889934906047553,
+      "LR_Coefficient": 0.8348803838728416
+    },
+    {
+      "Feature": "Available_S_mg_kg",
+      "RF_Importance": 0.0597421472623331,
+      "LR_Coefficient": 0.4971789409432423
+    },
+    {
+      "Feature": "Available_P_kg_ha",
+      "RF_Importance": 0.05354670102981231,
+      "LR_Coefficient": 0.594220851212234
+    },
+    {
+      "Feature": "Available_K_kg_ha",
+      "RF_Importance": 0.046237024666264864,
+      "LR_Coefficient": 0.4398282923755078
+    },
+    {
+      "Feature": "Mean_Temperature_C",
+      "RF_Importance": 0.034474887362145074,
+      "LR_Coefficient": 0.04799352717665519
+    },
+    {
+      "Feature": "Available_Mn_mg_kg",
+      "RF_Importance": 0.0330434906542489,
+      "LR_Coefficient": -0.08975479275915273
+    },
+    {
+      "Feature": "Soil_Moisture_pct",
+      "RF_Importance": 0.03250031685710754,
+      "LR_Coefficient": 0.0761042605693559
+    },
+    {
+      "Feature": "Annual_Rainfall_mm",
+      "RF_Importance": 0.03166568998015551,
+      "LR_Coefficient": -0.038322858434169646
+    }
+  ]
+}
